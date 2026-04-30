@@ -1,0 +1,18 @@
+# Используем официальный образ PostgreSQL 16 в качестве основы
+FROM postgres:18
+
+# Устанавливаем pgaudit из пакетов Debian
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    postgresql-18-pgaudit
+
+RUN mkdir -p /etc/postgresql/ssl
+
+COPY ./ssl/server.crt /etc/postgresql/ssl/server.crt
+COPY ./ssl/server.key /etc/postgresql/ssl/server.key
+COPY ./ssl/pub.key /etc/postgresql/ssl/pub.key
+COPY ./ssl/priv.key /etc/postgresql/ssl/priv.key
+
+RUN chown -R postgres:postgres /etc/postgresql/ssl && \
+    chmod 700 /etc/postgresql/ssl && \
+    chmod 600 /etc/postgresql/ssl/*.key && \
+    chmod 644 /etc/postgresql/ssl/*.crt

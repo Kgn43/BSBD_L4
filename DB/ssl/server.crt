@@ -1,0 +1,77 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            7d:5b:c6:a3:72:bf:4f:cb:3a:6f:05:1d:7c:19:de:22:8e:8f:38:d9
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: CN=db_postgreSQL_BD1
+        Validity
+            Not Before: Apr 29 15:42:51 2026 GMT
+            Not After : Apr 29 15:42:51 2027 GMT
+        Subject: CN=db_postgreSQL_BD1
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (2048 bit)
+                Modulus:
+                    00:a9:ee:2f:50:71:24:ea:1f:f4:a2:b3:57:55:3e:
+                    33:26:26:50:03:34:f9:e7:c2:e8:2b:23:8b:f5:97:
+                    a7:b5:b5:e1:53:74:4f:6d:7d:f9:b8:2c:a9:3e:03:
+                    79:f0:bc:83:ea:39:a6:95:c9:ee:b4:ae:77:61:58:
+                    5f:c3:dd:06:af:df:4c:2e:6d:91:cd:f2:99:e4:ad:
+                    b7:63:69:62:10:52:e7:6b:8c:26:f2:53:b9:74:14:
+                    13:1e:9f:03:c2:40:bc:c6:05:9b:bf:77:c9:52:1e:
+                    38:47:b3:cc:cd:e1:ed:34:75:af:73:89:2c:54:3f:
+                    f3:42:44:d4:b2:ac:de:45:83:f0:7d:db:c3:3b:a3:
+                    ab:ff:3f:94:81:ce:8c:95:05:ac:b3:3b:d9:c3:01:
+                    4a:9f:55:d2:a7:5f:28:c1:fe:2f:c8:ca:a1:26:9f:
+                    4e:2d:aa:7e:b6:7c:eb:91:8e:f3:bc:38:43:cc:19:
+                    0b:3f:6f:8f:84:aa:d0:2a:86:52:79:34:4c:bb:4c:
+                    01:dd:82:0d:26:73:7f:0d:df:32:75:cf:9e:10:50:
+                    d9:8c:73:cd:e8:43:eb:1d:50:44:f2:6c:8f:63:94:
+                    1d:de:22:e2:cd:ba:17:57:d4:66:7b:97:e4:9e:19:
+                    84:37:bb:f1:77:7b:cc:96:3c:ae:fc:d3:63:33:da:
+                    b2:97
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Subject Key Identifier: 
+                22:C5:4B:5D:CA:18:81:15:53:9D:4B:96:D6:23:84:FA:3B:5E:67:BC
+            X509v3 Authority Key Identifier: 
+                22:C5:4B:5D:CA:18:81:15:53:9D:4B:96:D6:23:84:FA:3B:5E:67:BC
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        17:7b:42:d5:af:65:88:42:c8:91:6b:10:58:fb:f5:b7:f7:09:
+        f6:54:2a:7f:50:8c:85:60:37:e1:4c:0a:69:bd:96:79:85:02:
+        e1:41:43:06:fb:a8:4e:ab:4b:84:81:74:18:4b:da:bd:c7:9b:
+        f8:dc:1b:8a:c4:ad:6a:90:b0:b9:12:4d:9c:b0:38:a5:3b:6f:
+        85:3b:e5:66:b4:89:5b:fa:ad:f6:cc:e1:64:8b:32:5e:d4:92:
+        a3:a9:f6:12:8a:cf:92:ee:6b:6e:22:c3:ed:bf:93:64:bc:85:
+        58:09:cf:11:92:07:dd:1a:aa:a7:6e:f4:c9:4a:f6:70:a8:fb:
+        b0:06:08:a2:58:51:ca:0b:88:2d:05:6d:ae:79:bb:cf:6e:2c:
+        12:59:91:37:d2:74:f8:f1:2c:81:7b:cf:63:a9:96:71:9a:1d:
+        67:12:e5:3b:ef:7f:5a:f9:e4:5e:37:22:9f:a5:16:67:9e:f3:
+        57:1d:50:ad:9c:6a:78:97:26:f3:b1:c3:87:5b:b7:e7:3b:a7:
+        9d:ee:e6:7b:74:b3:a4:81:c8:46:b7:3e:1e:ed:60:59:20:58:
+        85:37:2c:c8:e6:b6:ee:4c:21:ab:6a:da:b3:d4:bf:46:27:fe:
+        1f:0d:5e:ba:ab:77:a8:96:8f:96:dd:b7:51:c7:86:cb:c3:fd:
+        eb:3b:3b:53
+-----BEGIN CERTIFICATE-----
+MIIDGTCCAgGgAwIBAgIUfVvGo3K/T8s6bwUdfBneIo6PONkwDQYJKoZIhvcNAQEL
+BQAwHDEaMBgGA1UEAwwRZGJfcG9zdGdyZVNRTF9CRDEwHhcNMjYwNDI5MTU0MjUx
+WhcNMjcwNDI5MTU0MjUxWjAcMRowGAYDVQQDDBFkYl9wb3N0Z3JlU1FMX0JEMTCC
+ASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAKnuL1BxJOof9KKzV1U+MyYm
+UAM0+efC6Csji/WXp7W14VN0T219+bgsqT4DefC8g+o5ppXJ7rSud2FYX8PdBq/f
+TC5tkc3ymeStt2NpYhBS52uMJvJTuXQUEx6fA8JAvMYFm793yVIeOEezzM3h7TR1
+r3OJLFQ/80JE1LKs3kWD8H3bwzujq/8/lIHOjJUFrLM72cMBSp9V0qdfKMH+L8jK
+oSafTi2qfrZ865GO87w4Q8wZCz9vj4Sq0CqGUnk0TLtMAd2CDSZzfw3fMnXPnhBQ
+2YxzzehD6x1QRPJsj2OUHd4i4s26F1fUZnuX5J4ZhDe78Xd7zJY8rvzTYzPaspcC
+AwEAAaNTMFEwHQYDVR0OBBYEFCLFS13KGIEVU51LltYjhPo7Xme8MB8GA1UdIwQY
+MBaAFCLFS13KGIEVU51LltYjhPo7Xme8MA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZI
+hvcNAQELBQADggEBABd7QtWvZYhCyJFrEFj79bf3CfZUKn9QjIVgN+FMCmm9lnmF
+AuFBQwb7qE6rS4SBdBhL2r3Hm/jcG4rErWqQsLkSTZywOKU7b4U75Wa0iVv6rfbM
+4WSLMl7UkqOp9hKKz5Lua24iw+2/k2S8hVgJzxGSB90aqqdu9MlK9nCo+7AGCKJY
+UcoLiC0Fba55u89uLBJZkTfSdPjxLIF7z2OplnGaHWcS5Tvvf1r55F43Ip+lFmee
+81cdUK2caniXJvOxw4dbt+c7p53u5nt0s6SByEa3Ph7tYFkgWIU3LMjmtu5MIatq
+2rPUv0Yn/h8NXrqrd6iWj5bdt1HHhsvD/es7O1M=
+-----END CERTIFICATE-----
